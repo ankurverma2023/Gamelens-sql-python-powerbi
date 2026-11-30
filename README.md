@@ -1,4 +1,4 @@
-# Gamelens-sql-python-powerbi
+# Power_BI - Gamelens-sql-python-powerbi
 GameLens: gaming market intelligence on 500K reviews using SQL Server, Python and Power BI. AAA = 7.8% of games but 90.3% of revenue; India earns 3 pp less than its audience share.
 
 Topics: power-bi sql-server python pandas dax data-analytics business-intelligence gaming-analytics case-study portfolio-project
